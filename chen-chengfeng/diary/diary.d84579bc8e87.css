@@ -1,10 +1,10 @@
 /* 日记页与背面页共享。墨色分工：蓝黑=正文/她的正面；铅笔灰=背面、待写、留白；朱红=只用于订正、批注与花。 */
-:root{--paper:#f0ece3;--sheet:#faf7f0;--verso:#f3eee4;--ink:#203955;--soft:#59636b;--pencil:#8b918f;--red:#a53e26;--red-wash:rgba(165,62,38,.09);--line:rgba(32,57,85,.19);--rule:rgba(32,57,85,.10);--serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;--kai:"Kaiti SC","STKaiti","KaiTi","BiauKai","Songti SC","Noto Serif CJK SC",serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;--lh:34px;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--paper:#121a24;--sheet:#1a2431;--verso:#16202b;--ink:#e6dfcf;--soft:#a5adb3;--pencil:#7f878d;--red:#e08a6e;--red-wash:rgba(224,138,110,.12);--line:rgba(230,223,207,.18);--rule:rgba(230,223,207,.08);color-scheme:dark}}
+:root{--paper:#f0ece3;--sheet:#faf7f0;--verso:#f3eee4;--ink:#203955;--soft:#59636b;--pencil:#8b918f;--red:#a53e26;--red-wash:rgba(165,62,38,.09);--line:rgba(32,57,85,.19);--rule:rgba(32,57,85,.10);--gold:#b8862f;--pistil:#d9b46a;--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .36 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");--serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;--kai:"Kaiti SC","STKaiti","KaiTi","BiauKai","Songti SC","Noto Serif CJK SC",serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;--lh:34px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#121a24;--sheet:#1a2431;--verso:#16202b;--ink:#e6dfcf;--soft:#a5adb3;--pencil:#7f878d;--red:#e08a6e;--red-wash:rgba(224,138,110,.12);--line:rgba(230,223,207,.18);--rule:rgba(230,223,207,.08);--gold:#c9a058;--pistil:#c9a96a;color-scheme:dark}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 @media (max-width:600px){html{scroll-padding-top:128px}}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.9 var(--serif);font-synthesis:none;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper) var(--grain);color:var(--ink);font:16px/1.9 var(--serif);font-synthesis:none;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,ol,ul,figure,blockquote{margin:0}
 h1,h2,h3{font-weight:400;text-wrap:balance}
 a{color:inherit;text-underline-offset:5px}
@@ -18,9 +18,9 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;paddin
 /* 页眉 */
 .back-link{display:inline-block;text-decoration:none;font:11px/1.8 var(--sans);color:var(--red);letter-spacing:.1em;margin-bottom:48px}
 .kicker{display:block;font:10px/1.8 var(--sans);letter-spacing:.22em;color:var(--red)}
-.title{font-size:clamp(36px,6.4vw,62px);line-height:1.35;letter-spacing:.03em;margin:14px 0 14px}
+.title{font-size:clamp(36px,6.4vw,62px);line-height:1.35;letter-spacing:.03em;margin:14px 0 18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .title span{color:var(--pencil)}
-.sub{font-size:16px;line-height:2;color:var(--soft);max-width:36em}
+.sub{font-size:16px;line-height:2;color:var(--soft);max-width:31em;position:relative}
 .sub+.sub{margin-top:10px}
 
 /* 工具条：仅脚本可用时出现 */
@@ -48,7 +48,7 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;paddin
 
 /* 分区 */
 .part{margin-top:96px}
-.part-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;margin-bottom:36px}
+.part-head{position:relative;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;margin-bottom:36px}
 .part-head h2{font-size:30px;letter-spacing:.06em}
 .part-head .meta{margin-left:auto}
 
@@ -72,7 +72,6 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;paddin
 .face-head h3{font-size:20px;line-height:1.5;flex:1 1 12em}
 .stamp{font:10px/1 var(--sans);letter-spacing:.12em;padding:5px 7px;border:1px solid currentColor;color:var(--soft);white-space:nowrap}
 .stamp.said{color:var(--red)}
-.stamp.draft{color:var(--red);border-style:dashed}
 .face-body{padding:12px 26px 0;font-size:18px;line-height:var(--lh);background-image:repeating-linear-gradient(to bottom,transparent 0 calc(var(--lh) - 1px),var(--rule) calc(var(--lh) - 1px) var(--lh));background-origin:content-box;background-clip:content-box}
 .face-body p+p{margin-top:var(--lh)}
 .face-body q{quotes:"“" "”"}
@@ -82,9 +81,9 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;paddin
 .tc{font:11px/1.8 var(--sans);letter-spacing:.1em;color:var(--soft);font-variant-numeric:tabular-nums}
 .flip{font:12px/1 var(--sans);letter-spacing:.08em;padding:10px 14px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
 .flip:hover{border-color:var(--ink)}
-.front{background:var(--sheet);border-right:4px double var(--line)}
+.front{background:var(--grain),var(--sheet);border-right:4px double var(--line)}
 .front .face-body{font-family:var(--kai);padding-right:40px}
-.back{background:var(--verso);border-left:4px double var(--line);margin-top:-1px}
+.back{background:var(--grain),var(--verso);border-left:4px double var(--line);margin-top:-1px}
 .back .face-head{flex-direction:row-reverse}
 .back .face-head .side{flex:1 1 auto;text-align:right}
 .back .face-body{color:var(--pencil);padding-left:40px}
@@ -98,16 +97,14 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;paddin
 
 /* 脚本可用：正反叶叠放，可翻 */
 .js .leaf-inner{display:grid;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.25,.75,.2,1)}
-.js .face{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden;display:grid;grid-template-rows:auto 1fr auto}
+.js .face{position:relative;grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden;display:grid;grid-template-rows:auto 1fr auto}
 .js .back{transform:rotateY(180deg);margin-top:0}
 .js .leaf.is-back .leaf-inner{transform:rotateY(-180deg)}
 
 /* 背面页：只有背面纸 */
-.verso-only .face{background:var(--verso);border-left:4px double var(--line);border-right:1px solid var(--line)}
+.verso-only .face{background:var(--grain),var(--verso);border-left:4px double var(--line);border-right:1px solid var(--line)}
 .verso-only .face-body{font-family:var(--serif);color:var(--ink);padding-left:40px;padding-right:26px}
 .verso-only .face-body ul{padding-left:1.2em}
-.draft-note{margin-top:28px;padding:14px 18px;border:1px dashed var(--red);font:13px/1.9 var(--sans);color:var(--soft);max-width:38em}
-.draft-note b{color:var(--red);font-weight:500}
 
 /* 刻度 */
 .gauges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -162,6 +159,64 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;paddin
 .ending .big{font:clamp(26px,5vw,42px)/1.6 var(--kai);color:var(--red)}
 .ending .small{font:11px/1.8 var(--sans);color:var(--soft);letter-spacing:.18em;margin-top:14px}
 .ending a{display:inline-block;margin-top:34px;font:12px/1.8 var(--sans);letter-spacing:.16em;color:var(--red);text-decoration:none;border-bottom:1px solid var(--red);padding-bottom:6px}
+
+/* 题图与印章 */
+.hero{position:relative}
+.hero .sprig{position:absolute;right:-5%;top:-70px;width:min(48%,440px);pointer-events:none;z-index:0}
+.hero>*:not(.sprig){position:relative;z-index:1}
+.seal{width:34px;height:59px;flex:none;transform:rotate(-3deg);opacity:.92;align-self:center}
+.seal-bg{fill:var(--red)}
+.seal-in{fill:none;stroke:var(--paper);stroke-width:1.2}
+.seal-tx{fill:var(--paper);font:600 23px var(--kai)}
+
+/* 写意花枝 */
+.ink-art .branch path{fill:var(--ink);fill-opacity:.86}
+.ink-art .moss{fill:var(--ink);fill-opacity:.75}
+.ink-art .petal{fill:var(--pg)}
+.ink-art .pg0{stop-color:var(--red);stop-opacity:.16}
+.ink-art .pg1{stop-color:var(--red);stop-opacity:.38}
+.ink-art .pg2{stop-color:var(--red);stop-opacity:.72}
+.ink-art .petal-vein{fill:none;stroke:var(--red);stroke-opacity:.4;stroke-width:.7;stroke-linecap:round}
+.ink-art .stamen{fill:none;stroke:var(--ink);stroke-opacity:.6;stroke-width:.55;stroke-linecap:round}
+.ink-art .anther{fill:var(--gold)}
+.ink-art .pistil{fill:var(--pistil)}
+.ink-art .sepal{fill:var(--ink);fill-opacity:.78}
+.ink-art .bud{fill:var(--red);fill-opacity:.66}
+.ink-art .b1,.ink-art .b2,.ink-art .b3{transform-box:fill-box;transform-origin:center;animation:ink-breathe 6s ease-in-out infinite}
+.ink-art .b2{animation-delay:-2s}
+@keyframes ink-breathe{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.06) rotate(4deg)}}
+
+/* 页边小画 */
+.margin{display:grid;gap:14px;align-content:start}
+.doodle{width:62px;height:62px;fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;filter:url(#hand);opacity:.85;transform:rotate(-3deg)}
+.row:nth-child(even) .doodle{transform:rotate(4deg)}
+.ico{width:22px;height:22px;flex:none;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-right:2px;align-self:center}
+.o-fill{fill:var(--red);fill-opacity:.32;stroke:var(--red)}
+.o-dot,.o-stroke{stroke:var(--red)}
+
+/* 翻页的光影 */
+.js .face::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .8s cubic-bezier(.25,.75,.2,1)}
+.js .front::after{background:linear-gradient(90deg,rgba(10,18,28,0) 30%,rgba(10,18,28,.22))}
+.js .back::after{background:linear-gradient(270deg,rgba(10,18,28,0) 30%,rgba(10,18,28,.22));opacity:1}
+.js .leaf.is-back .front::after{opacity:1}
+.js .leaf.is-back .back::after{opacity:0}
+.leaf.turning{animation:lift .8s cubic-bezier(.25,.75,.2,1)}
+@keyframes lift{50%{transform:translateY(-10px)}}
+
+/* 月份大字 */
+.bignum{position:absolute;right:-4px;top:-84px;font:400 clamp(72px,10vw,116px)/.8 var(--serif);color:var(--pencil);opacity:.13;pointer-events:none;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.part-head .meta{position:relative}
+
+/* 结尾的花 */
+.end-flower{width:96px;height:96px;display:block;margin:0 auto 18px}
+
+@media (max-width:820px){
+  .margin{grid-template-columns:auto minmax(0,1fr);align-items:start}
+  .doodle{width:44px;height:44px}
+  .hero .sprig{position:relative;display:block;right:auto;top:auto;width:78%;margin:-10px -6% -6px auto}
+  .sub{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){.ink-art .b1,.ink-art .b2,.ink-art .b3,.leaf.turning{animation:none}.js .face::after{transition:none}}
 
 @media (max-width:820px){
   .row{grid-template-columns:minmax(0,1fr)}

@@ -15,13 +15,17 @@
   }
 
   var leaves = d.querySelectorAll(".leaf");
-  leaves.forEach(function (leaf) { setFace(leaf, false); });
+  leaves.forEach(function (leaf) {
+    setFace(leaf, false);
+    leaf.addEventListener("animationend", function () { leaf.classList.remove("turning"); });
+  });
 
   d.querySelectorAll("[data-flip]").forEach(function (btn) {
     btn.hidden = false;
     btn.addEventListener("click", function () {
       var leaf = btn.closest(".leaf"), toBack = !leaf.classList.contains("is-back");
       setFace(leaf, toBack);
+      leaf.classList.remove("turning"); void leaf.offsetWidth; leaf.classList.add("turning");
       var next = leaf.querySelector(toBack ? ".back [data-flip]" : ".front [data-flip]");
       if (next) next.focus({ preventScroll: true });
     });
