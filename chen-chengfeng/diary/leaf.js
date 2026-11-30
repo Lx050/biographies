@@ -184,4 +184,25 @@
       note.textContent = n < words.length ? words[n] : (n % 5 === 0 ? "又写满一个“正”，还是数不过来。" : "数不过来了。");
     });
   }
+  /* ---------- 相片：点开时，从纸上揭下来 ---------- */
+  var photos = d.querySelectorAll("[data-photo]");
+  if (photos.length && typeof HTMLDialogElement === "function") {
+    var box = d.createElement("dialog");
+    box.className = "lightbox";
+    box.setAttribute("aria-label", "照片");
+    box.innerHTML = '<img alt=""><p></p>';
+    d.body.appendChild(box);
+    var bImg = box.querySelector("img"), bCap = box.querySelector("p");
+    photos.forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        var img = a.querySelector("img");
+        bImg.src = a.getAttribute("href");
+        bImg.alt = img.alt;
+        bCap.textContent = img.alt;
+        box.showModal();
+      });
+    });
+    box.addEventListener("click", function () { box.close(); });
+  }
 })();
