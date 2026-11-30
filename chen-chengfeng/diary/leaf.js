@@ -105,7 +105,7 @@
   if (all) all.addEventListener("click", function () {
     var toBack = all.getAttribute("aria-pressed") !== "true";
     all.setAttribute("aria-pressed", toBack ? "true" : "false");
-    all.textContent = toBack ? "全部翻回正面" : "全部翻到背面";
+    all.textContent = toBack ? "把每一页都放回去" : "把每一页都翻过来";
     var i = 0;
     leaves.forEach(function (leaf) {
       var r = leaf.getBoundingClientRect(), visible = r.bottom > 0 && r.top < innerHeight;
@@ -169,7 +169,7 @@
     var STROKES = ["M6 6 H34", "M20 6 V34", "M20 19 H30", "M10 20 V34", "M4 34 H36"];
     var svg = tally.querySelector("svg"), num = d.querySelector("[data-tally-n]"), note = d.querySelector("[data-tally-p]");
     var n = svg.querySelectorAll("path").length;
-    var words = ["", "", "", "", "", "", "", "", "八次。", "九次。", "十次，两个“正”。", "还是“何止”。"];
+    var words = ["", "", "", "", "", "", "", "", "八次。", "九次。", "十次，两个“正”字写满了。", "还是“何止”。"];
     tally.addEventListener("click", function () {
       var c = Math.floor(n / 5), s = n % 5;
       var p = d.createElementNS("http://www.w3.org/2000/svg", "path");
@@ -181,7 +181,7 @@
       svg.setAttribute("viewBox", "0 0 " + Math.ceil(n / 5) * 44 + " 40");
       num.textContent = n;
       tally.setAttribute("aria-label", "再添一笔，现在是" + n + "次");
-      note.textContent = n < words.length ? words[n] : (n % 5 === 0 ? "又写满一个“正”。数不过来。" : "数不过来。");
+      note.textContent = n < words.length ? words[n] : (n % 5 === 0 ? "又写满一个“正”，还是数不过来。" : "数不过来了。");
     });
   }
 })();
