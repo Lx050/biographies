@@ -5,101 +5,410 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,noarchive">
 <meta name="theme-color" content="#203955">
-<title>扉页｜一本只写正面的日记 · 陈成凤</title>
-<link rel="stylesheet" href="../style.aee0baf2e748.css">
-<style>
-:root{color:var(--ink);background:var(--paper)}
-.diary-wrap{max-width:920px;margin:0 auto;padding:120px 7% 90px}
-.back-link{display:inline-block;text-decoration:none;font:11px/1.8 var(--sans);color:var(--red);letter-spacing:.1em;margin-bottom:54px}
-.diary-kicker{font:10px/1.8 var(--sans);letter-spacing:.22em;color:var(--red)}
-.diary-title{font-size:clamp(34px,6vw,58px);line-height:1.4;margin:14px 0 8px;letter-spacing:.02em}
-.diary-sub{font-size:15px;line-height:2;color:var(--soft);max-width:620px}
-.rule{border:0;border-top:1px solid var(--line);margin:48px 0}
-section.diary-block+section.diary-block{margin-top:64px}
-.block-head{display:flex;align-items:baseline;gap:16px;margin-bottom:30px}
-.block-head h2{font-size:28px;font-weight:400}
-.block-head span{font:10px/1.8 var(--sans);color:var(--soft);letter-spacing:.12em}
-.foreword{background:var(--sheet);border:1px solid var(--line);padding:38px 8%}
-.foreword p{font-size:17px;line-height:2.05}
-.foreword p+p{margin-top:20px}
-.foreword em{font-style:normal;color:var(--red)}
-ol.timeline{list-style:none;margin:0;padding:0;counter-reset:leaf}
-ol.timeline li{position:relative;padding:0 0 30px 34px;counter-increment:leaf}
-ol.timeline li:before{content:counter(leaf);position:absolute;left:0;top:2px;font:11px/1.8 var(--sans);color:var(--red)}
-ol.timeline li:not(:last-child):after{content:"";position:absolute;left:5px;top:24px;bottom:6px;border-left:1px solid var(--line)}
-.tl-date{display:block;font:10px/1.8 var(--sans);letter-spacing:.1em;color:var(--soft)}
-.tl-name{font-size:21px;line-height:1.5;margin:2px 0 6px}
-.tl-text{font-size:15px;line-height:1.95;color:var(--soft)}
-blockquote.saying{margin:0 0 22px;padding:6px 0 6px 22px;border-left:2px solid var(--red);font-size:19px;line-height:1.9}
-ul.todo{list-style:none;margin:0;padding:0}
-ul.todo li{position:relative;padding:0 0 16px 26px;font-size:16px;line-height:1.9}
-ul.todo li:before{content:"";position:absolute;left:0;top:11px;width:9px;height:9px;border:1px solid var(--red)}
-.ending{text-align:center;padding:60px 0 0}
-.ending .big{font-size:clamp(26px,5vw,42px);line-height:1.6;color:var(--red)}
-.ending .small{font:11px/1.8 var(--sans);color:var(--soft);letter-spacing:.18em;margin-top:18px}
-@media(max-width:600px){.diary-wrap{padding-top:96px}.foreword{padding:30px 8%}.block-head{display:block}.block-head span{display:block;margin-top:6px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
-</style>
+<meta name="description" content="陈成凤的日记，只写正面。九月到十一月，一叶一页，翻过来是梁博星在同一时刻说的话。">
+<title>正面与背面｜陈成凤的日记</title>
+<link rel="stylesheet" href="diary.eba5d79888ed.css">
+<script src="leaf.a8912962df0d.js" defer></script>
 </head>
 <body>
-<main class="diary-wrap">
+
+<main class="wrap">
 <a class="back-link" href="../">↩ 回到《陈到功成》</a>
-
-<span class="diary-kicker">A DIARY · 只写正面</span>
-<h1 class="diary-title">扉页，与一本日记的背面。</h1>
-<p class="diary-sub">录音整理于 2026 年 11 月 29 日晚，逐页翻读，从九月到十一月。本子只用正面，背面留给你写——九、十、十一月已过，留给你的是十二月和一月。</p>
-
-<hr class="rule">
-
-<section class="diary-block">
-<div class="block-head"><h2>扉页</h2><span>关于“意义”</span></div>
-<div class="foreword">
-<p>初二之前，我是一个情感很淡薄的人，觉得这些都可有可无。后来遇到<em>闺蜜</em>，她是一个很会引导别人的人，我现在对待任何重要的人的方式，其实都是她教的。</p>
-<p>这份用心只限于一小部分人——你、闺蜜、白一兰，不会有很多，因为这是一件<em>耗费精力</em>的事。即使是熟悉的人，也有人不会接受你的善意，会觉得你多管闲事；所以只能凭下意识的感觉，看自己怎么去感受。</p>
+<span class="kicker">下卷 · 她记 / 一本只写正面的日记</span>
+<h1 class="title">正面<span>与</span>背面</h1>
+<p class="sub">2026 年 11 月 29 日晚，她把日记一页页翻给他听，录音两小时二十九分。本子只用正面，背面留给他写：九、十、十一月已过，留给他的是十二月和一月。</p>
+<p class="sub">每一叶的正面是她写的，按录音整理；翻过来，是他在同一时刻说的话。他没说的地方，背面空着。</p>
+<div class="toolbar" hidden>
+<div class="seg" role="group" aria-label="选择人称"><button type="button" data-person="2" aria-pressed="true">第二人称 · 我与你</button><button type="button" data-person="3" aria-pressed="false">第三人称 · 她与他</button></div>
+<button class="tool" type="button" data-flip-all aria-pressed="false">全部翻到背面<i>↻</i></button>
+</div>
+<ol class="months" aria-label="按月份翻"><li><a href="#m9" style="--gap:16px"><span class="m">9<small>月</small></span><span class="lines"></span><span class="who">她写 · 1 页</span></a></li><li><a href="#m10" style="--gap:9px"><span class="m">10<small>月</small></span><span class="lines"></span><span class="who">她写 · 6 页</span></a></li><li><a href="#m11" style="--gap:5px"><span class="m">11<small>月</small></span><span class="lines"></span><span class="who">她写 · 13 页</span></a></li><li class="blank"><a href="back/#m12"><span class="m">12<small>月</small></span><span class="lines"></span><span class="who">留给他 · 草稿</span></a></li><li class="blank"><a href="back/#m1"><span class="m">1<small>月</small></span><span class="lines"></span><span class="who">留给他 · 草稿</span></a></li></ol>
+<section class="part" id="m0" aria-label="扉页"><div class="part-head"><h2>扉页</h2><span class="meta">1 叶</span></div>
+<div class="row">
+<article class="leaf" id="d0000" aria-labelledby="d0000-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="扉页 正面">
+<header class="face-head"><span class="date">扉页</span><h3 id="d0000-t">关于“意义”</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p><span class="pr" data-s="我" data-t="她">我</span>很少在日记的第一页写字，这一句考虑了很久。初二之前，<span class="pr" data-s="我" data-t="她">我</span>是一个情感很淡薄的人，觉得什么都可有可无，就像现在的<span class="pr" data-s="你" data-t="他">你</span>。后来遇到闺蜜，她很会引导别人。<span class="pr" data-s="我" data-t="她">我</span>现在对待重要的人的方式，其实都是她教的。</p><p>这份用心只给一小部分人：<span class="pr" data-s="你" data-t="他">你</span>、闺蜜、白一兰，不会有很多，因为这是一件耗费精力的事。本子只用正面，背面留给<span class="pr" data-s="你" data-t="他">你</span>。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:00:02</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="扉页 背面">
+<header class="face-head"><span class="stamp said">原话</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="said-line">我不用关心它的本意，只用关心它在我脑海里到底是什么感觉。</span><br><span>说的是给学姐写的那句诗，“当时明月在”。前天晚上忽然想到的。</span><br><span class="aside"><span class="pr" data-s="我" data-t="她">我</span>想起<span class="pr" data-s="你" data-t="他">你</span>画的那幅烟花，中间剩下的两个人。</span></div>
+<footer class="face-foot"><span class="tc">录音 00:00:02</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">页码</span>每一叶右下角是录音时间码。整段录音两小时二十九分，从扉页一直翻到最后一页。</p></aside>
 </div>
 </section>
-
-<section class="diary-block">
-<div class="block-head"><h2>时间线</h2><span>逐页往回翻</span></div>
-<ol class="timeline">
-<li><span class="tl-date">09 / 21</span><div class="tl-name">犹豫，与一枚戒指</div><div class="tl-text">你在群里发了数字庭院的链接，我点进去看到某一条。那时从江西回来已经准备好了戒指，可我知道你当时还喜欢王雪。我判断：无论同意与否，底层指向都是“你不喜欢我”，只是表象不同。</div></li>
-<li><span class="tl-date">10 / 07</span><div class="tl-name">高铁上的那封信</div><div class="tl-text">并排落座，看似公共空间，其实只有我们两人。信里用第二人称写：“笔墨落于纸页，所有遥不可及的思念都借那封信奔赴到了你面前……羡慕那些文字，可以落在你的掌间。”你回答的开头两个字是“可以”，不是“不可以”，你说因为没有经验。</div></li>
-<li><span class="tl-date">10 / 08</span><div class="tl-name">打印机，与“两个月”</div><div class="tl-text">给你打印机时一半开心（有正当理由一起吃饭）、一半不开心（知道在骗自己）。1 号楼前我一直在想喜欢一个不喜欢自己的人是否明智，可你站到面前，这些都不重要了。你当时说的是“两个月”。</div></li>
-<li><span class="tl-date">10 / 25</span><div class="tl-name">生日，第一次主动牵手</div><div class="tl-text">我平时周日不出校园，但很想一起过生日。下地铁后觉得像“亲近的陌生人”，我主动牵了你的手。你说当时没感觉，直到看到建筑作品才开心——你解释，那是因为从前单方面付出没人回应，恰好有人带来温暖。</div></li>
-<li><span class="tl-date">11 / 11（原误写 10 / 10）</span><div class="tl-name">芦荟胶，宿舍楼下第一次搂抱</div><div class="tl-text">李梦生日当晚回来，你送了芦荟胶。我以“接你”为借口，以为没有正当理由你会很抵触；你说或许当时已经不抵触。宿舍楼下第一次搂抱，你说只是“帮了一下”。</div></li>
-<li><span class="tl-date">11 / 01 — 02</span><div class="tl-name">《赤壁赋》，与“一条路走到黑”</div><div class="tl-text">生理期疼得直不起腰，我已决定一条路走到黑、死缠烂打，两个月结束后重新再追一遍。第二天清早六点想到《赤壁赋》，肯定了前一天的决定。</div></li>
-<li><span class="tl-date">11 / 03 — 06</span><div class="tl-name">课表、看电影，与第一次主动伸手</div><div class="tl-text">你把课表和考试时间发给我，我理解为允许进入你的节奏、信息共享。看电影时你第一次主动伸手要牵——这是里程碑式的节点。电影里问：如果知道这段感情一定会结束，你还会不会选择认识那个人？</div></li>
-<li><span class="tl-date">11 / 08</span><div class="tl-name">办公室的沙发</div><div class="tl-text">做项目时，你在沙发上第一次靠、搂住我。我判断你从看完电影之后彻底接受了，但不确定是“确定了这个怀抱是我”，还是“刚好我在身边”。</div></li>
-<li><span class="tl-date">11 / 12 — 17</span><div class="tl-name">告白，与第三个愿望</div><div class="tl-text">“等待一场初雪”是手误，应为“一段正式的告白”。初雪没等到，花到了，告白等到了这一张。17 日，距高铁递信已四十天，我许愿：不要伤心、不要生病、不要有其他的。</div></li>
-<li><span class="tl-date">11 / 27</span><div class="tl-name">生病，崩溃，与急诊</div><div class="tl-text">昏睡三节课，头疼、视觉发蓝，回宿舍越睡越难受，发烧做同一个梦——物体无限变大。绷不住哭了，去挂急诊吊了两瓶盐水。那天你十点就睡了，我想了一万种可能。</div></li>
-</ol>
+<section class="part" id="m9" aria-label="九月"><div class="part-head"><h2>九月</h2><span class="meta">2026 · SEPTEMBER · 1 叶</span></div>
+<div class="row">
+<article class="leaf" id="d0921" aria-labelledby="d0921-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="09 / 21 正面">
+<header class="face-head"><span class="date">09 / 21</span><h3 id="d0921-t">犹豫，与一枚戒指</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>那天<span class="pr" data-s="你" data-t="他">你</span>在群里发了数字庭院的链接，<span class="pr" data-s="我" data-t="她">我</span>点进去，看到了某一条。那时<span class="pr" data-s="我" data-t="她">我</span>刚从江西回来，戒指已经准备好了，可<span class="pr" data-s="我" data-t="她">我</span>知道<span class="pr" data-s="你" data-t="他">你</span>还喜欢王雪。</p><p><span class="pr" data-s="我" data-t="她">我</span>想，无论<span class="pr" data-s="你" data-t="他">你</span>同意与否，底层指向的都是“<span class="pr" data-s="你" data-t="他">你</span>不喜欢<span class="pr" data-s="我" data-t="她">我</span>”，只是表象不同。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:06:28</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
 </section>
-
-<section class="diary-block">
-<div class="block-head"><h2>金句</h2><span>原话与感受</span></div>
-<blockquote class="saying">我不用关心他的本意，只用关心他在我脑海里到底是什么感觉。</blockquote>
-<blockquote class="saying">所有相遇都是结果，而不是起点。能拥抱的时候，就不要犹豫。</blockquote>
-<blockquote class="saying">相爱本身就是结果。如果白头偕老叫结果，也总会有一个人先离开。</blockquote>
-<blockquote class="saying">并不是所有人都值得你给高期待的善意。</blockquote>
-<blockquote class="saying">误会常常因为双方表达得太过隐晦，但隐晦并不意味着不珍贵、不坦诚。</blockquote>
-<blockquote class="saying">我们大概永远学不会赤裸裸地表达需求，又期待有人看穿，把玫瑰送给那个下意识的你。</blockquote>
-<blockquote class="saying">只要我喜欢你比喜欢其他人多哪怕 0.000001，那就是喜欢我。</blockquote>
-<blockquote class="saying">每天想你，何止七次。</blockquote>
+<section class="face back" aria-label="09 / 21 背面">
+<header class="face-head"><span class="stamp said">原话</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="said-line">现在对很多人，都已经淡了。</span><br></div>
+<footer class="face-foot"><span class="tc">录音 00:06:28</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
 </section>
-
-<section class="diary-block">
-<div class="block-head"><h2>待办</h2><span>写在纸上的事</span></div>
-<ul class="todo">
-<li>周一去抽血，并做动态心电图（校医开单）。</li>
-<li>日记本背面留给你，写十二月和一月，同一时间点、同一情境下你的感受。</li>
-</ul>
-</section>
-
-<div class="ending">
-<div class="big">最后一句是——我喜欢你。</div>
-<div class="small">整个细胞都在为你欢呼</div>
 </div>
-
+</article>
+<aside></aside>
+</div>
+</section>
+<section class="part" id="m10" aria-label="十月"><div class="part-head"><h2>十月</h2><span class="meta">2026 · OCTOBER · 6 叶</span></div>
+<div class="row">
+<article class="leaf" id="d1007" aria-labelledby="d1007-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="10 / 07 正面">
+<header class="face-head"><span class="date">10 / 07</span><h3 id="d1007-t">高铁上的那封信</h3><span class="stamp said">原话</span></header>
+<div class="face-body"><p>信里用第二人称写：<q>笔墨落于纸页，所有遥不可及的思念都借那封信奔赴到了你面前……羡慕那些文字，可以落在你的掌间。</q>伏笔留到最后。</p><p>高铁上并排落座，看似公共空间，其实只有<span class="pr" data-s="我们" data-t="他们">我们</span>两个人。说完那天，<span class="pr" data-s="我" data-t="她">我</span>自己挑破了最后一丁点幻想。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:10:03</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="10 / 07 背面">
+<header class="face-head"><span class="stamp said">原话</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="said-line">更多时候是空白，少部分时间在考虑怎么拒绝。</span><br><span>回答的开头两个字是“可以”，不是“不可以”。</span><br><span class="said-line">因为没有经验。</span><br></div>
+<footer class="face-foot"><span class="tc">录音 00:10:03</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">原话</span>引号里是信的原文。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1008" aria-labelledby="d1008-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="10 / 08 正面">
+<header class="face-head"><span class="date">10 / 08</span><h3 id="d1008-t">打印机，与“两个月”</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>给<span class="pr" data-s="你" data-t="他">你</span>打印机那天，<span class="pr" data-s="我" data-t="她">我</span>一半开心，一半不开心。开心的是有正当理由一起吃饭、出去玩；不开心的是知道自己在骗自己。</p><p>来 1 号楼之前，<span class="pr" data-s="我" data-t="她">我</span>一直在想，喜欢一个不喜欢自己的人是否明智。可<span class="pr" data-s="你" data-t="他">你</span>站到面前，这些都不重要了。现在<span class="pr" data-s="我" data-t="她">我</span>很确定，自己没有“不甘心”。抢不到，只是技不如人。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:13:04</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="10 / 08 背面">
+<header class="face-head"><span class="stamp">转述</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="said-line">两个月。</span><br><span>那天在 1 号楼前说的期限。</span><br></div>
+<footer class="face-foot"><span class="tc">录音 00:13:04</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1025" aria-labelledby="d1025-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="10 / 25 正面">
+<header class="face-head"><span class="date">10 / 25</span><h3 id="d1025-t">生日，第一次主动牵手</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p><span class="pr" data-s="我" data-t="她">我</span>平时周日不出校园，上六休一，周日是缓冲。可<span class="pr" data-s="我" data-t="她">我</span>很想和<span class="pr" data-s="你" data-t="他">你</span>一起过生日。</p><p>饭不好吃，咖啡厅不好喝，天气也不好，<span class="pr" data-s="我" data-t="她">我</span>觉得那天很失败。下了地铁，像亲近的陌生人，<span class="pr" data-s="我" data-t="她">我</span>主动牵了<span class="pr" data-s="你" data-t="他">你</span>的手。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:23:26</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="10 / 25 背面">
+<header class="face-head"><span class="stamp said">原话</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="said-line">挺成功的。</span><br><span class="said-line">当时没感觉。</span><br><span>吃完饭之前一直有点疏离，看到建筑作品的时候，开心了。之前总是单方面付出，需要回报的时候没有人；那天刚好有人带来温暖。</span><br><span class="aside">这是行为上升到了情感。</span></div>
+<footer class="face-foot"><span class="tc">录音 00:23:26</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1028" aria-labelledby="d1028-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="10 / 28 正面">
+<header class="face-head"><span class="date">10 / 28</span><h3 id="d1028-t">贝果</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p><span class="pr" data-s="我" data-t="她">我</span>不爱吃零食，也不尝试新东西。不知道<span class="pr" data-s="你" data-t="他">你</span>对什么感兴趣，觉得吃也许是。</p><p>贝果和芦荟胶都是借口，好让<span class="pr" data-s="我" data-t="她">我</span>心安理得地浪费<span class="pr" data-s="你" data-t="他">你</span>的时间。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:29:54</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="10 / 28 背面">
+<header class="face-head"><span class="stamp said">原话</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="said-line">现在也并没有找到感兴趣的事情。</span><br><span class="aside">不要否定当时的自己。</span></div>
+<footer class="face-foot"><span class="tc">录音 00:29:54</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1029" aria-labelledby="d1029-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="10 / 29 正面">
+<header class="face-head"><span class="date">10 / 29</span><h3 id="d1029-t">充电宝，33 路</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>那天没见面，只在微信上聊。充电宝、33 路，是那天唯一的记忆点。</p><p>那时<span class="pr" data-s="我" data-t="她">我</span>已经释怀，想慢一点。可<span class="pr" data-s="你" data-t="他">你</span>说的“两个月”让<span class="pr" data-s="我" data-t="她">我</span>不得不快，怕节点一到就戛然而止，没有任何争取的空间。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:33:52</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="10 / 29 背面">
+<header class="face-head"><span class="stamp">留白</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span>背面还空着。</span><span class="blank-line"></span><span class="blank-line"></span><span class="blank-line"></span></div>
+<footer class="face-foot"><span class="tc">录音 00:33:52</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1031" aria-labelledby="d1031-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="10 / 31 正面">
+<header class="face-head"><span class="date">10 / 31</span><h3 id="d1031-t">终点</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>跑步那天，<span class="pr" data-s="我" data-t="她">我</span>在终点等<span class="pr" data-s="你" data-t="他">你</span>。<span class="pr" data-s="你" data-t="他">你</span>跑完意识都不太清了，<span class="pr" data-s="我" data-t="她">我</span>扶住<span class="pr" data-s="你" data-t="他">你</span>。</p><p><span class="pr" data-s="我" data-t="她">我</span>自己跑完八百米累成狗，不想让<span class="pr" data-s="你" data-t="他">你</span>看到，走了三公里才缓过来。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:36:04</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="10 / 31 背面">
+<header class="face-head"><span class="stamp">转述</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="said-line">被扶住的时候，挺舒适的。</span><br></div>
+<footer class="face-foot"><span class="tc">录音 00:36:04</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside></aside>
+</div>
+</section>
+<section class="part" id="m11" aria-label="十一月"><div class="part-head"><h2>十一月</h2><span class="meta">2026 · NOVEMBER · 13 叶</span></div>
+<div class="row">
+<article class="leaf" id="d1101" aria-labelledby="d1101-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="11 / 01 — 02 正面">
+<header class="face-head"><span class="date guess">11 / 01 — 02</span><h3 id="d1101-t">《赤壁赋》，与“一条路走到黑”</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p><span class="pr" data-s="你" data-t="他">你</span>说不想待在宿舍，挺难受，<span class="pr" data-s="我们" data-t="他们">我们</span>就出去吃饭。<span class="pr" data-s="你" data-t="他">你</span>挺难受，但不知道怎么面对。</p><p>那天<span class="pr" data-s="我" data-t="她">我</span>生理期疼得直不起腰，已经决定：一条路走到黑，死缠烂打，两个月结束后重新再追一遍。第二天清早六点，<span class="pr" data-s="我" data-t="她">我</span>想到《赤壁赋》，肯定了前一天的决定。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:39:52</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="11 / 01 — 02 背面">
+<header class="face-head"><span class="stamp">留白</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span>背面还空着。</span><span class="blank-line"></span><span class="blank-line"></span><span class="blank-line"></span></div>
+<footer class="face-foot"><span class="tc">录音 00:39:52</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">推定</span>录音转写写作“十月”。转写常把“十月”“十一月”混在一起，这里按翻页顺序推定为十一月。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1103" aria-labelledby="d1103-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="11 / 03 — 04 正面">
+<header class="face-head"><span class="date guess">11 / 03 — 04</span><h3 id="d1103-t">课表，与那场电影</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p><span class="pr" data-s="你" data-t="他">你</span>把课表和考试时间发给<span class="pr" data-s="我" data-t="她">我</span>。<span class="pr" data-s="我" data-t="她">我</span>理解为，允许<span class="pr" data-s="我" data-t="她">我</span>进入<span class="pr" data-s="你" data-t="他">你</span>现在的节奏，信息共享。那时的位置，是要好的朋友。</p><p>看电影那天，<span class="pr" data-s="我" data-t="她">我</span>原本想写：吃什么饭不重要，重要的是坐在身边吃饭。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:46:10</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="11 / 03 — 04 背面">
+<header class="face-head"><span class="stamp said">原话</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="said-line">有来有往才能谈。</span><br><span>也想看那部电影，可正片不如几个高潮片段有意思。那天睡着了。</span><br></div>
+<footer class="face-foot"><span class="tc">录音 00:46:10</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">推定</span>录音转写写作“十月”。转写常把“十月”“十一月”混在一起，这里按翻页顺序推定为十一月。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1106" aria-labelledby="d1106-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="11 / 06 正面">
+<header class="face-head"><span class="date guess">11 / 06</span><h3 id="d1106-t">第一次主动伸手</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>电影里问：<q>如果你知道这段感情一定会结束，你还会不会选择认识那个人？</q><span class="pr" data-s="我" data-t="她">我</span>的答案是：所有相遇都是结果，而不是起点。能见面的时候就好好见面，能拥抱的时候就不要犹豫。</p><p>看电影时，<span class="pr" data-s="你" data-t="他">你</span>第一次主动伸手要牵。这是里程碑式的节点。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:50:24</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="11 / 06 背面">
+<header class="face-head"><span class="stamp">留白</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="more"><a href="back/#b-film">这个问题的回答，写在背面的十二月 ↗</a></span><br></div>
+<footer class="face-foot"><span class="tc">录音 00:50:24</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">推定</span>录音转写写作“十月”。转写常把“十月”“十一月”混在一起，这里按翻页顺序推定为十一月。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1108" aria-labelledby="d1108-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="11 / 08 正面">
+<header class="face-head"><span class="date guess">11 / 08</span><h3 id="d1108-t">办公室的沙发</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>在办公室做项目，<span class="pr" data-s="你" data-t="他">你</span>在沙发上第一次靠过来，搂住<span class="pr" data-s="我" data-t="她">我</span>。<span class="pr" data-s="我" data-t="她">我</span>判断<span class="pr" data-s="你" data-t="他">你</span>从看完电影之后彻底接受了，但不确定是“确定了这个温暖的怀抱是<span class="pr" data-s="我" data-t="她">我</span>”，还是“刚好<span class="pr" data-s="我" data-t="她">我</span>在身边”。潜意识接受的可能有，但不到八成。</p><p>第二天<span class="pr" data-s="你" data-t="他">你</span>先走，<span class="pr" data-s="我" data-t="她">我</span>去送。很累，抱一下就不累了。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:53:08</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="11 / 08 背面">
+<header class="face-head"><span class="stamp">留白</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span>背面还空着。</span><span class="blank-line"></span><span class="blank-line"></span><span class="blank-line"></span></div>
+<footer class="face-foot"><span class="tc">录音 00:53:08</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">推定</span>录音转写写作“十月”。转写常把“十月”“十一月”混在一起，这里按翻页顺序推定为十一月。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1111" aria-labelledby="d1111-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="10 / 10 11 / 11 正面">
+<header class="face-head"><span class="date"><del>10 / 10</del> <ins>11 / 11</ins></span><h3 id="d1111-t">芦荟胶，宿舍楼下</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>李梦生日那晚，十点多回来，<span class="pr" data-s="你" data-t="他">你</span>送了芦荟胶。<span class="pr" data-s="我" data-t="她">我</span>用“接<span class="pr" data-s="你" data-t="他">你</span>”当借口。没有正当理由，<span class="pr" data-s="你" data-t="他">你</span>当时应该很抵触吧。</p><p>那是第一次在宿舍楼下搂抱。</p></div>
+<footer class="face-foot"><span class="tc">录音 00:16:45</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="10 / 10 11 / 11 背面">
+<header class="face-head"><span class="stamp">转述</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="said-line">或许当时已经不抵触了。</span><br><span>大一的时候别人送东西都拒绝，拿人手短，后来慢慢就收了。</span><br><span class="said-line">只是帮了一下。</span><br><span>从认识的人旁边经过，对方没有问。</span><br></div>
+<footer class="face-foot"><span class="tc">录音 00:16:45</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note"><span class="meta">她自己的订正</span>本子里写作 10 月 10 日，排在 10 / 08 后面。翻读时她想起来，是 11 月 11 日那天晚上。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1112" aria-labelledby="d1112-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="11 / 12 正面">
+<header class="face-head"><span class="date guess">11 / 12</span><h3 id="d1112-t">告白，与初雪</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>喜欢一个人，真的会觉得亏欠，所以想做一点仪式感。<span class="pr" data-s="我" data-t="她">我</span>在等<del>一场初雪</del><ins>一段正式的告白</ins>。</p><p>初雪没等到，花到了。告白，等到了今天这一张。</p></div>
+<footer class="face-foot"><span class="tc">录音 01:16:59</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="11 / 12 背面">
+<header class="face-head"><span class="stamp">留白</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span>背面还空着。</span><span class="blank-line"></span><span class="blank-line"></span><span class="blank-line"></span></div>
+<footer class="face-foot"><span class="tc">录音 01:16:59</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note"><span class="meta">她自己的订正</span>原文“等待一场初雪”是手误，应为“一段正式的告白”。</p><p class="note soft"><span class="meta">推定</span>录音转写写作“十月”。转写常把“十月”“十一月”混在一起，这里按翻页顺序推定为十一月。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1117" aria-labelledby="d1117-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="11 / 17 正面">
+<header class="face-head"><span class="date guess">11 / 17</span><h3 id="d1117-t">第三个愿望</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>距离 10 月 7 日，已经四十天。</p><p><span class="pr" data-s="我" data-t="她">我</span>许了第三个愿望：不要伤心，不要生病，不要有其他的。</p></div>
+<footer class="face-foot"><span class="tc">录音 01:16:59</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="11 / 17 背面">
+<header class="face-head"><span class="stamp">留白</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span>背面还空着。</span><span class="blank-line"></span><span class="blank-line"></span><span class="blank-line"></span></div>
+<footer class="face-foot"><span class="tc">录音 01:16:59</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">推定</span>录音转写写作“十月”。转写常把“十月”“十一月”混在一起，这里按翻页顺序推定为十一月。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1118" aria-labelledby="d1118-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="11 / 18 正面">
+<header class="face-head"><span class="date guess">11 / 18</span><h3 id="d1118-t">酸奶给你</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>吃完饭，<span class="pr" data-s="你" data-t="他">你</span>说：“酸奶给你。”</p><p>下意识说出来的，都是真心话。</p></div>
+<footer class="face-foot"><span class="tc">录音 01:25:34</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="11 / 18 背面">
+<header class="face-head"><span class="stamp">留白</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span>背面还空着。</span><span class="blank-line"></span><span class="blank-line"></span><span class="blank-line"></span></div>
+<footer class="face-foot"><span class="tc">录音 01:25:34</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">推定</span>录音转写写作“十月”。转写常把“十月”“十一月”混在一起，这里按翻页顺序推定为十一月。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1122" aria-labelledby="d1122-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="11 / 22 正面">
+<header class="face-head"><span class="date guess">11 / 22</span><h3 id="d1122-t">黑客松的会</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>在食堂、在 1 号楼前，<span class="pr" data-s="你" data-t="他">你</span>和别人聊工作、聊大人的事，<span class="pr" data-s="我" data-t="她">我</span>插不进去。</p><p>后来<span class="pr" data-s="你" data-t="他">你</span>叫<span class="pr" data-s="我" data-t="她">我</span>一起开黑客松的会。<span class="pr" data-s="我" data-t="她">我</span>觉得，这回是真正走进了<span class="pr" data-s="你" data-t="他">你</span>的圈子。</p></div>
+<footer class="face-foot"><span class="tc">录音 01:25:34</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="11 / 22 背面">
+<header class="face-head"><span class="stamp">留白</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span>背面还空着。</span><span class="blank-line"></span><span class="blank-line"></span><span class="blank-line"></span></div>
+<footer class="face-foot"><span class="tc">录音 01:25:34</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">推定</span>录音转写写作“十月”。转写常把“十月”“十一月”混在一起，这里按翻页顺序推定为十一月。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1124" aria-labelledby="d1124-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="11 / 24 正面">
+<header class="face-head"><span class="date guess">11 / 24</span><h3 id="d1124-t">隐晦</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>误会常常因为双方表达得太过隐晦。但隐晦并不意味着不珍贵、不坦诚。</p><p><span class="pr" data-s="我们" data-t="他们">我们</span>都期望对方猜到结果，大概率和预期有差别；落差累积多了，就会怀疑默契，怀疑感情。</p></div>
+<footer class="face-foot"><span class="tc">录音 01:50:14</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="11 / 24 背面">
+<header class="face-head"><span class="stamp">留白</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span>背面还空着。</span><span class="blank-line"></span><span class="blank-line"></span><span class="blank-line"></span></div>
+<footer class="face-foot"><span class="tc">录音 01:50:14</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">推定</span>录音转写写作“十月”。转写常把“十月”“十一月”混在一起，这里按翻页顺序推定为十一月。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1126" aria-labelledby="d1126-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="11 / 26 正面">
+<header class="face-head"><span class="date guess">11 / 26</span><h3 id="d1126-t">项链</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p><span class="pr" data-s="我" data-t="她">我</span>大概永远学不会赤裸裸地表达自己的需求和情感。伸手要东西会不好意思，就假装不需要，又期待有人能看穿，把玫瑰小心翼翼地送给那个下意识的人。</p><p><span class="pr" data-s="我" data-t="她">我</span>并不缺这条项链，只是想收到<span class="pr" data-s="你" data-t="他">你</span>送的礼物。见面时一杯奶茶，从口袋里掏出一把糖，主动抱一下，主动牵手，都算礼物。</p></div>
+<footer class="face-foot"><span class="tc">录音 01:57:53</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="11 / 26 背面">
+<header class="face-head"><span class="stamp">留白</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span>背面还空着。</span><span class="blank-line"></span><span class="blank-line"></span><span class="blank-line"></span></div>
+<footer class="face-foot"><span class="tc">录音 01:57:53</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">推定</span>录音转写写作“十月”。转写常把“十月”“十一月”混在一起，这里按翻页顺序推定为十一月。</p></aside>
+</div>
+<div class="row">
+<article class="leaf" id="d1127" aria-labelledby="d1127-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="11 / 27 正面">
+<header class="face-head"><span class="date">11 / 27</span><h3 id="d1127-t">生病，崩溃，急诊</h3><span class="stamp">转述</span></header>
+<div class="face-body"><p>早八的马原课，<span class="pr" data-s="我" data-t="她">我</span>昏睡了三节，头疼，视觉发蓝。十一点回宿舍睡，越睡越难受：嗓子疼，头晕，宿舍在眼前打转。四点下床喝感冒灵，等梦婷回来。发烧时一直做同一个梦，东西无限变大。绷不住哭了，去挂急诊，吊了两瓶盐水。</p><p>那天觉得“没有一个人”，收到的都是句号，很寒心。<span class="pr" data-s="我" data-t="她">我</span>觉得这病是情绪压出来的，也觉得自己在闹脾气、太矫情。<span class="pr" data-s="你" data-t="他">你</span>那天十点就睡了，<span class="pr" data-s="我" data-t="她">我</span>想了一万种可能。</p></div>
+<footer class="face-foot"><span class="tc">录音 02:04:31</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="11 / 27 背面">
+<header class="face-head"><span class="stamp">留白</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="more"><a href="back/#b-1127">这一页的背面，写在十二月 ↗</a></span><br></div>
+<footer class="face-foot"><span class="tc">录音 02:04:31</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside></aside>
+</div>
+<div class="row">
+<article class="leaf" id="dlast" aria-labelledby="dlast-t">
+<div class="leaf-inner">
+<section class="face front" aria-label="最后一页 正面">
+<header class="face-head"><span class="date">最后一页</span><h3 id="dlast-t">何止七次</h3><span class="stamp said">原话</span></header>
+<div class="face-body"><p>第二人称是跳不出来，只能以主观身份写；第三人称是想强迫自己跳出来，以局外人的身份看。</p><p>结尾写的是：每天想<span class="pr" data-s="你" data-t="他">你</span>，何止七次。手抖了，觉得结尾写得不太好。</p><p>最后一句是：<span class="pr" data-s="我" data-t="她">我</span>喜欢<span class="pr" data-s="你" data-t="他">你</span>。</p></div>
+<footer class="face-foot"><span class="tc">录音 02:19:13</span><button class="flip" type="button" data-flip hidden>翻到背面<i>↻</i></button></footer>
+</section>
+<section class="face back" aria-label="最后一页 背面">
+<header class="face-head"><span class="stamp said">原话</span><span class="meta side">背面 · 同一时刻，<span class="pr" data-s="你" data-t="他">你</span>的感受</span></header>
+<div class="face-body"><span class="said-line">整个细胞都在为你欢呼。</span><br></div>
+<footer class="face-foot"><span class="tc">录音 02:19:13</span><button class="flip" type="button" data-flip hidden>翻回正面<i>↺</i></button></footer>
+</section>
+</div>
+</article>
+<aside><p class="note soft"><span class="meta">人称</span>页面顶上的人称开关，就是从这一页来的。</p></aside>
+</div>
+</section>
+<section class="part" id="scale" aria-labelledby="h-scale"><div class="part-head"><h2 id="h-scale">刻度</h2><span class="meta">她用数字称心意</span></div>
+<div class="row"><div class="gauges">
+<a class="gauge" href="#d1008"><span class="meta">10 / 08 · 打印机</span><span class="num">50<small>/ 50</small></span><span class="bar" role="img" aria-label="一半开心，一半不开心"><i></i><i></i></span><p>一半开心，一半不开心。</p></a>
+<a class="gauge" href="#d1108"><span class="meta">11 / 08 · 沙发</span><span class="num">&lt; 80<small>%</small></span><span class="ruler" role="img" aria-label="接近八成但不到"><span class="mk" style="left:77%"><span>不到 80</span></span></span><p>潜意识接受的可能，有，但不到八成。</p></a>
+<div class="gauge"><span class="meta">喜欢的标准</span><span class="num">0.000001</span><span class="ruler" role="img" aria-label="一个几乎看不见的刻度"><span class="mk" style="left:50.3%;width:1px"><span>多这一点就算</span></span></span><p>只要<span class="pr" data-s="你" data-t="他">你</span>喜欢<span class="pr" data-s="我" data-t="她">我</span>比喜欢别人多这一点，就是喜欢<span class="pr" data-s="我" data-t="她">我</span>。哪怕同时喜欢一百个人。</p></div>
+<a class="gauge" href="#dlast"><span class="meta">最后一页</span><span class="num">7<small>次，何止</small></span><span class="ticks" role="img" aria-label="七格填满，之后还有"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="more"></i><i class="more"></i><i class="more"></i></span><p>七格之后，用虚线接着往下画。</p></a>
+<div class="gauge wide"><span class="meta">“两个月” · 10 / 08 — 12 / 08</span><span class="num">61<small>天</small></span><span class="ruler" role="img" aria-label="从十月八日到十二月八日的两个月，第四十天和录音那天已标出"><span class="mk start" style="left:0"><span>10 / 08 说出期限</span></span><span class="mk" style="left:65.6%"><span>40 天 · 第三个愿望</span></span><span class="mk" style="left:85.2%"><span>11 / 29 录音</span></span><span class="mk end" style="left:calc(100% - 2px)"><span>12 / 08</span></span></span><p>那时<span class="pr" data-s="我" data-t="她">我</span>想慢一点，可这两个月让<span class="pr" data-s="我" data-t="她">我</span>不得不快。</p></div>
+</div><aside><p class="note soft"><span class="meta">规矩</span>这里只放她说过的数字。不算平均，不画趋势，不替她换算。</p></aside></div></section>
+<section class="part" id="qa" aria-labelledby="h-qa"><div class="part-head"><h2 id="h-qa">同题两答</h2><span class="meta">一个问题，两栏回答</span></div>
+<div class="row"><div>
+<div class="qa"><p class="qa-q">如果你知道这段感情一定会结束，你还会不会选择认识那个人？</p><div class="qa-a"><div><span class="who">她 · 11 / 06 看完电影</span><p>所有相遇都是结果，而不是起点。能见面的时候就好好见面，能拥抱的时候就不要犹豫，能相爱的时候就用力去爱。</p></div><div class="his"><span class="who">他 · 草稿</span><p>会。</p><a href="back/#b-film">读背面 ↗</a></div></div></div>
+<div class="qa"><p class="qa-q">毕业以后，怎么走？</p><div class="qa-a"><div><span class="who">她 · 录音 01:12:30</span><p>大二大三修完所有课，大四留一年空窗，直接就业。不想让你选择时有顾虑，也不想自己没得选。</p></div><div class="his"><span class="who">他 · 录音 01:12:30 · 转述</span><p>先工作几年，再读研。保研上不了，必须考，想先缓一缓。大概率会这样。</p></div></div></div>
+<div class="qa"><p class="qa-q">喜欢一个不喜欢自己的人，是否明智？</p><div class="qa-a"><div><span class="who">她 · 10 / 08</span><p>你站到面前的时候，这些都不重要了。</p></div><div class="his"><span class="who">他 · 还没写</span><div class="ruled-blank" role="img" aria-label="空白答案栏"></div></div></div></div>
+</div><aside><p class="note soft"><span class="meta">留白</span>右栏写满之前，一直是横线。</p></aside></div></section>
+<section class="part" id="things" aria-labelledby="h-things"><div class="part-head"><h2 id="h-things">物件索引</h2><span class="meta">按东西找日子</span></div>
+<div class="row"><div><ol class="index"><li><a href="#d0921">戒指<span class="dots"></span><span class="pg">09 / 21</span></a></li><li><a href="#d1007">信<span class="dots"></span><span class="pg">10 / 07</span></a></li><li><a href="#d1008">打印机<span class="dots"></span><span class="pg">10 / 08</span></a></li><li><a href="#d1028">贝果<span class="dots"></span><span class="pg">10 / 28</span></a></li><li><a href="#d1029">充电宝，33 路<span class="dots"></span><span class="pg">10 / 29</span></a></li><li><a href="#d1103">课表与考试时间<span class="dots"></span><span class="pg">11 / 03</span></a></li><li><a href="#d1111">芦荟胶<span class="dots"></span><span class="pg">11 / 11</span></a></li><li><a href="#d1112">花<span class="dots"></span><span class="pg">11 / 12</span></a></li><li><a href="#d1118">酸奶<span class="dots"></span><span class="pg">11 / 18</span></a></li><li><a href="#d1122">黑客松的会<span class="dots"></span><span class="pg">11 / 22</span></a></li><li><a href="#d1126">项链<span class="dots"></span><span class="pg">11 / 26</span></a></li><li><a href="#d1127">感冒灵，两瓶盐水<span class="dots"></span><span class="pg">11 / 27</span></a></li><li class="soft"><a href="#d1126">一杯奶茶，一把糖<span class="dots"></span><span class="pg">见“项链”</span></a></li><li class="soft"><a href="#d1126">主动抱一下<span class="dots"></span><span class="pg">见“项链”</span></a></li></ol><p class="index-foot">贝果和芦荟胶，都是借口，好让<span class="pr" data-s="我" data-t="她">我</span>心安理得地浪费<span class="pr" data-s="你" data-t="他">你</span>的时间。</p></div>
+<aside><p class="note soft"><span class="meta">为什么按物件</span>日记里每一次见面，都挂在一样东西上。</p></aside></div></section>
+<section class="part" id="sayings" aria-labelledby="h-say"><div class="part-head"><h2 id="h-say">金句</h2><span class="meta">原话</span></div><div class="row"><div class="sayings"><blockquote>我不用关心它的本意，只用关心它在我脑海里到底是什么感觉。</blockquote><blockquote>所有相遇都是结果，而不是起点。能拥抱的时候，就不要犹豫。</blockquote><blockquote>相爱本身就是结果。如果白头偕老叫结果，也总会有一个人先离开。</blockquote><blockquote>并不是所有人都值得你给高期待的善意。</blockquote><blockquote>误会常常因为双方表达得太过隐晦，但隐晦并不意味着不珍贵、不坦诚。</blockquote><blockquote>成为厉害的人，意味着有更多选择。</blockquote><blockquote>只要我喜欢你比喜欢其他人多哪怕 0.000001，那就是喜欢我。</blockquote><blockquote>每天想你，何止七次。</blockquote></div><aside></aside></div></section>
+<section class="part" id="todo" aria-labelledby="h-todo"><div class="part-head"><h2 id="h-todo">待办</h2><span class="meta">写在纸上的事</span></div>
+<div class="row"><ul class="todo"><li>周一（11 / 30）去抽血，做动态心电图。校医开的单。</li><li>日记本的背面留给他，写十二月和一月：同一个时间点、同一个情境下，他的感受是什么。<a href="back/">去背面 ↗</a></li></ul><aside></aside></div></section>
+<div class="ending"><div class="big">最后一句是，<span class="pr" data-s="我" data-t="她">我</span>喜欢<span class="pr" data-s="你" data-t="他">你</span>。</div><div class="small">背面：整个细胞都在为你欢呼</div><a href="back/">翻到背面 · 十二月与一月 ↗</a></div>
 </main>
 </body>
 </html>
